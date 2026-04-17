@@ -1,0 +1,56 @@
+# ── Secretos — NUNCA subir ──────────────────────
+.env
+opencode.json
+
+# ── Entornos virtuales ───────────────────────────
+.venv/
+venv/
+env/
+
+# ── Python ───────────────────────────────────────
+__pycache__/
+*.py[cod]
+*.pyo
+*.egg-info/
+dist/
+build/
+
+# ── Datos generados localmente ───────────────────
+# Ignora los Parquet/datos reales pero conserva el scaffolding (.gitkeep)
+data/**/*.parquet
+data/**/*.snappy.parquet
+data/bronze/*/
+data/silver/*/
+data/gold/comercial/
+data/quarantine/*/
+
+# ── Artefactos de Spark ──────────────────────────
+derby.log
+metastore_db/
+spark-warehouse/
+
+# ── Jupyter ──────────────────────────────────────
+.ipynb_checkpoints/
+
+# ── Node / npm ───────────────────────────────────
+node_modules/
+package-lock.json
+.npm/
+
+# ── Puppeteer / Chromium ─────────────────────────
+.cache/
+
+# ── OpenCode (herramienta de desarrollo) ─────────
+.opencode/
+
+# ── IDE ──────────────────────────────────────────
+.vscode/
+.idea/
+*.swp
+
+# ── macOS ─────────────────────────────────────────
+.DS_Store
+
+# ── Logs ─────────────────────────────────────────
+*.log
+logs/

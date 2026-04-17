@@ -1,0 +1,6 @@
+spark:
+  spark.sql.shuffle.partitions: 4
+  spark.sql.adaptive.enabled: "true"
+  spark.sql.adaptive.coalescePartitions.enabled: "true"
+  spark.driver.memory: 2g
+  spark.executor.memory: 2g
